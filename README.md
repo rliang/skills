@@ -5,6 +5,7 @@ Agent skills by [rliang](https://github.com/rliang), each in `skills/<name>/` fo
 | Skill | What it does |
 |---|---|
 | [animated-explainer](skills/animated-explainer) | Explains a concept, a document or the previous reply as one offline HTML deck of hand-drawn, step-through animations written in code with Canvas Commons. |
+| [flow-graph](skills/flow-graph) | Draws an interactive HTML flow graph of a codebase, pipeline, diff or proposal, mapped from its source, with expandable groups, highlightable flows and a crossing-minimising layout. |
 | [stacking-prs](skills/stacking-prs) | Plans, builds, updates and merges stacked GitHub PRs with `gh stack`, ordered and sized for the reviewer, with new tests in their own PR. |
 | [writing-pr-descriptions](skills/writing-pr-descriptions) | Writes PR descriptions for the reviewer: intent, one subsection per behaviour change, breaking changes, and nothing from the session that produced the diff. |
 

@@ -1,0 +1,10 @@
+{
+  "name": "flow-graph",
+  "description": "Interactive HTML flow graphs of a codebase, a pipeline, a diff or a proposal, with expandable groups, highlightable flows and a crossing-minimising layout.",
+  "version": "0.1.0",
+  "author": {"name": "rliang", "url": "https://github.com/rliang"},
+  "repository": "https://github.com/rliang/skills",
+  "license": "MIT",
+  "keywords": ["architecture", "data-flow", "diagram", "react-flow", "xyflow", "elk", "diff", "html"],
+  "skills": ["./"]
+}

@@ -9,6 +9,11 @@
       "description": "Offline, step-through HTML decks of hand-drawn animations that explain a concept or a document."
     },
     {
+      "name": "flow-graph",
+      "source": "./skills/flow-graph",
+      "description": "Interactive HTML flow graphs of a codebase, pipeline, diff or proposal: expandable groups, highlightable flows, crossing-minimising layout."
+    },
+    {
       "name": "stacking-prs",
       "source": "./skills/stacking-prs",
       "description": "Stacked GitHub PRs with gh stack, shaped for the reviewer: cheap changes first, small PRs, new tests in their own PR."
