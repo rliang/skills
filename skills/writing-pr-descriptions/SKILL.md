@@ -84,8 +84,11 @@ When the PR reimplements existing behaviour (a port to another language or frame
 
 ## Style
 
-- Plain, direct sentences, written by a senior engineer to a peer. No hype, no filler adjectives, no hedging.
-- Let the text breathe, in Intent and in each change subsection: one idea per paragraph, one to three sentences each. Start a new paragraph when the subject changes (the problem, a consumer it hits, what this PR does, why a change takes this shape), rather than chaining them into one block.
+- Prose rules come from the `simple-english` skill, if installed: load it and write every sentence of the body by its Document rules, in Plain mode. Where it conflicts with this skill, this skill wins:
+  - The structure above is fixed. A `###` subsection of one or two sentences is correct, so skip its rule against short headings.
+  - The reader knows the codebase. Define only the terms this PR introduces.
+- Without it: plain, direct sentences from a senior engineer to a peer. Active voice, simple tenses, no em-dashes. No hype, no filler adjectives, no hedging.
+- One idea per paragraph, one to three sentences each, in Intent and in each change subsection. Start a new paragraph when the subject changes (the problem, a consumer it hits, what this PR does, why a change takes this shape).
 - Exact identifiers in backticks: files, flags, error codes, config keys.
 - Motivation comes from the author. When they haven't said why, write TODO: why?.
 - Length follows the decisions, not the diff: a one-patch PR is a few sentences, a later PR of a stack that repeats an established pattern stays under 250 words, and 500 words is the ceiling for any PR, counted on the prose (diagram labels excluded). Over it, replace explanation with a diagram where the content is structural, then cut what is left before facts.
@@ -103,7 +106,7 @@ Since #812 the staging `orders-api` pods run the new Rust service next to the No
 
 This sends staging traffic through it. Every request to `orders-api` (the web app, the admin tool, the `/docs` route) now lands on the Rust proxy. It serves its own `/v2/*` routes and forwards everything else to Node on `127.0.0.1:3000`.
 
-Merge once QA has finished testing on staging.
+Merge after QA finishes its tests on staging.
 
 ## Proposed Changes
 
@@ -120,4 +123,4 @@ None
 
 ## Before you answer
 
-Check that every sentence answers one of these questions: what changed, why, what a reviewer or consumer must do, or where to look. Delete the rest. Then, for each remaining sentence, ask whether the reviewer could disagree with it or needs it to check the diff; if neither, and the title, the diff or the parent PR already says it, delete it. Then look for any paragraph that walks through a flow, a structure or a before/after, and turn it into a diagram.
+Check that every sentence answers one of these questions: what changed, why, what a reviewer or consumer must do, or where to look. Delete the rest. Then, for each remaining sentence, ask whether the reviewer could disagree with it or needs it to check the diff; if neither, and the title, the diff or the parent PR already says it, delete it. Then look for any paragraph that walks through a flow, a structure or a before/after, and turn it into a diagram. Last, if `simple-english` is loaded, run its document self-check on the prose.

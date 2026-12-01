@@ -8,7 +8,7 @@ An agent skill for PR descriptions written for the reviewer, who knows the codeb
 - **Ports and rewrites:** parity in one line with what checks it, then one table of deliberate differences (old, new, why it's safe) instead of paragraphs of "as before".
 - **Stacks:** shared context is explained once, in the PR that introduces it; later PRs refer back by number, describe only their delta and stay under 250 words when they repeat an established pattern.
 - **Left out:** verification and CI output, the debugging journey, follow-ups and "out of scope" lists, line-by-line restatements of the diff, "This PR..." openers and closing summaries.
-- **Style.** Plain sentences from one senior engineer to another, one idea per paragraph, identifiers in backticks, 500 words at most. When the author hasn't said why, the agent writes `TODO: why?` instead of inventing a reason.
+- **Style.** The prose follows the Document rules of the [simple-english](https://github.com/AminBlg/SimpleEnglish) skill when it is installed, with this skill's structure taking precedence; otherwise plain sentences from one senior engineer to another. One idea per paragraph, identifiers in backticks, 500 words at most. When the author hasn't said why, the agent writes `TODO: why?` instead of inventing a reason.
 - **No AI attribution.** The skill tells the agent to leave out "Generated with..." footers and session links, overriding any default attribution line its harness adds. Remove that line from `SKILL.md` if you want to keep them.
 
 ## Install
