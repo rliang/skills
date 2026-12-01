@@ -17,7 +17,8 @@ If the repo has a PR template (`.github/pull_request_template.md`, `.github/PULL
 1. Optional first line: the design doc or ticket link, and "Follows #N" if it builds on another PR. Only the direct parent: never list the earlier PRs of a stack or say which number this one is.
 2. ## Intent
 3. ## Proposed Changes
-4. ## Breaking Changes
+4. ## Decisions to Review (only when the PR carries choices a reviewer should explicitly approve)
+5. ## Breaking Changes
 
 ## Intent (a few short paragraphs, plus at most a few bullets)
 
@@ -32,7 +33,6 @@ If the repo has a PR template (`.github/pull_request_template.md`, `.github/PULL
 - Context lives in Intent; a subsection adds to it rather than repeating it.
 - A table only for a real inventory: resources, endpoints, a state-by-outcome matrix. It goes inside the subsection it belongs to.
 - Quote user-facing strings only when the exact wording is the point.
-- When the PR carries choices a reviewer should explicitly approve, add a `### Decisions to review` subsection before `### Where to look`: one to three questions, each with the evidence it rests on ("Ignore the `legacyMode` flag? No caller in the web app, the admin tool or the workers sends it."). Leave it out when the only decision is the PR itself.
 - When the diff spans several files and the substantive ones are not obvious, end with a `### Where to look` subsection: substantive files, then mechanical ones. On a large diff, open it with the rough split of the changed lines (substantive code, tests, generated or mechanical files), so the reviewer can size the work before starting.
 
 ## Diagrams (prefer them to prose for shape, flow and before/after)
@@ -67,6 +67,11 @@ When the PR reimplements existing behaviour (a port to another language or frame
 - Context the whole stack shares (its goal, the rollout or feature-flag mechanism, a contract every PR follows, the test harness) is explained once, in the PR that introduces it, or in the design doc. Later PRs refer to it in a few words with its PR number ("served once the route is enabled, see #812") instead of re-explaining it.
 - Each later PR describes only what it adds on top of its parent. A PR that applies a pattern an earlier PR established (one more route, one more handler) stays under 250 words.
 - When a later PR in the stack carries the evidence reviewers would otherwise check by hand (a differential test, a harness), point at it from every PR it covers, and prefer ordering the stack so it lands first.
+
+## Decisions to Review
+
+- One to three questions the reviewer should explicitly answer, each with the evidence it rests on: "Ignore the `legacyMode` flag? No caller in the web app, the admin tool or the workers sends it."
+- Leave the section out when the only decision is the PR itself.
 
 ## Breaking Changes
 
